@@ -1,0 +1,59 @@
+{
+  "text_features": [
+    "master_text"
+  ],
+  "genre_features": [
+    "sim_genre_drama",
+    "sim_genre_comedy",
+    "sim_genre_international_movies",
+    "sim_genre_dramas",
+    "sim_genre_action",
+    "sim_genre_comedies",
+    "sim_genre_suspense",
+    "sim_genre_documentaries",
+    "sim_genre_kids",
+    "sim_genre_international_tv_shows",
+    "sim_genre_horror",
+    "sim_genre_documentary",
+    "sim_genre_animation",
+    "sim_genre_special_interest",
+    "sim_genre_romance",
+    "sim_genre_action_&_adventure",
+    "sim_genre_family",
+    "sim_genre_adventure",
+    "sim_genre_tv_dramas",
+    "sim_genre_independent_movies",
+    "sim_genre_science_fiction",
+    "sim_genre_children_&_family_movies",
+    "sim_genre_romantic_movies",
+    "sim_genre_tv_comedies",
+    "sim_genre_thrillers",
+    "sim_genre_international",
+    "sim_genre_docuseries",
+    "sim_genre_arts",
+    "sim_genre_entertainment",
+    "sim_genre_and_culture"
+  ],
+  "numerical_features": [
+    "content_age",
+    "duration_minutes",
+    "genre_count",
+    "cast_count",
+    "content_richness_score",
+    "title_length",
+    "title_word_count"
+  ],
+  "platform_features": [
+    "platform_netflix",
+    "platform_hulu",
+    "platform_amazon_prime",
+    "platform_disneyplus"
+  ],
+  "content_metadata": [
+    "content_id",
+    "title",
+    "platform",
+    "type",
+    "release_year"
+  ]
+}

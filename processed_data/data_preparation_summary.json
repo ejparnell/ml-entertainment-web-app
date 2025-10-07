@@ -1,0 +1,30 @@
+{
+  "data_preparation_summary": {
+    "total_records": 22996,
+    "platforms": 4,
+    "unique_titles": 22093,
+    "content_types": {
+      "Movie": 16479,
+      "TV Show": 6517
+    },
+    "average_content_richness": 0.8512676117585667,
+    "features_created": 117,
+    "text_features_ready": true,
+    "categorical_features_encoded": true,
+    "numerical_features_normalized": true,
+    "similarity_features_prepared": true
+  },
+  "platform_distribution": {
+    "Amazon Prime": 9667,
+    "Netflix": 8806,
+    "Hulu": 3073,
+    "Disney+": 1450
+  },
+  "data_quality_metrics": {
+    "records_with_cast": "17638",
+    "records_with_director": "14720",
+    "records_with_description": "22949",
+    "average_genre_count": 2.100321795094799,
+    "average_content_age": 14.189293790224387
+  }
+}
